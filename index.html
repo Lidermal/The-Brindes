@@ -9,7 +9,7 @@
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1512">
 <meta property="og:title" content="The Brindes — Catálogo personalizado">
 <meta property="og:description" content="Escolha o brinde, personalize com sua marca, veja em 360° e peça pelo WhatsApp.">
-<meta property="og:image" content="logo.png">
+<meta property="og:image" content="brindes.png">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4 60 32 32 60 4 32Z' fill='%23073d2f'/%3E%3Cpath d='M32 16 48 32 32 48 16 32Z' fill='%23d9c21f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -261,7 +261,7 @@ footer p{font-size:13.5px;max-width:38ch}
 
 <header>
   <a class="marca" href="#topo">
-    <img src="logo.png" alt="The Brindes" onerror="this.outerHTML='<b>The Brindes</b>'">
+    <img src="brindes.png" alt="The Brindes" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='logo.png'}else{this.outerHTML='<b>The Brindes</b>'}">
   </a>
   <nav class="hnav"><a href="#catalogo">Catálogo</a><a href="#como">Como funciona</a><a href="#contato">Contato</a></nav>
   <div class="hacoes">
@@ -458,10 +458,12 @@ footer p{font-size:13.5px;max-width:38ch}
 <script>
 "use strict";
 /* ================================================================
-   CONFIGURE AQUI — DDI+DDD+número, só dígitos. Ex.: "5586999999999"
-   Vazio = o WhatsApp abre o seletor de conversa (modo demonstração).
+   CONFIGURE AQUI — DDI+DDD+número, só dígitos.
+   Número de teste atual: +55 86 9972-7692
+   (Se o WhatsApp não abrir a conversa, inclua o 9º dígito:
+    5586999727692 — padrão atual dos celulares brasileiros.)
 ================================================================ */
-const CONFIG={whatsapp:""};
+const CONFIG={whatsapp:"558699727692"};
 
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const brl=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
@@ -504,7 +506,7 @@ const px=id=>`https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?aut
 const EXTRA={
 copo:{foto:[11240601,3301773],area:{x:.5,y:.52,w:.36,h:.4},tags:"tumbler térmico inox stanley café",desc:"Aço inox com parede dupla, tampa e gravação a laser."},
 taca:{foto:[36087551,34736666],area:{x:.5,y:.36,w:.3,h:.3},tags:"vinho champagne cristal vidro",desc:"Vidro cristal com gravação elegante para eventos."},
-garrafa:{foto:[41592202,3737800],area:{x:.5,y:.55,w:.28,h:.36},tags:"squeeze inox água térmica",desc:" Inox térmico 500 ml, mantém a temperatura por horas."},
+garrafa:{foto:[41592202,3737800],area:{x:.5,y:.55,w:.28,h:.36},tags:"squeeze inox água térmica",desc:"Inox térmico 500 ml, mantém a temperatura por horas."},
 caneca:{foto:[11075707],area:{x:.46,y:.52,w:.36,h:.4},tags:"cerâmica café chá porcelana",desc:"Cerâmica 325 ml, sublimação de alta definição."},
 agenda:{foto:[40981716,5124877],area:{x:.5,y:.5,w:.5,h:.5},tags:"planner executiva couro diária",desc:"Capa dura com elástico, gravação em baixo relevo."},
 caderno:{foto:[272980,12039670],area:{x:.54,y:.5,w:.5,h:.5},tags:"espiral universitário capa dura",desc:"Capa dura espiralada, 96 folhas personalizadas."},
